@@ -1,2 +1,64 @@
-# AWS-step-functions
-Projeto desenvolvido para consolidar meus conhecimentos em workflows automatizados com AWS Step Functions.
+# Workflows Automatizados com AWS Step Functions
+
+Projeto desenvolvido durante o curso **Computação em Nuvem com AWS** da **DIO (Digital Innovation One)** em parceria com o **Santander Code Girls - 2025**.
+
+---
+
+## Sobre o Projeto
+
+Este projeto teve como objetivo compreender e aplicar **workflows automatizados utilizando o AWS Step Functions**.
+
+Durante o estudo, foi demonstrado como **integrar diferentes serviços AWS** — como Lambda, S3, DynamoDB, e API Gateway — dentro de uma **máquina de estados**, controlando o fluxo de execução, decisões condicionais e tratamento de erros.
+
+---
+
+## O que é o AWS Step Functions
+
+O **AWS Step Functions** é um serviço gerenciado que facilita a **orquestração de processos** por meio de **máquinas de estados visuais**. Ele permite definir, monitorar e executar fluxos de tarefas automatizadas, com suporte a:
+
+- Coordenação de funções AWS Lambda e outros serviços;
+- Execuções paralelas e condicionais;
+- Tratamento de exceções e reprocessamento automático;
+- Monitoramento em tempo real das execuções.
+
+Em resumo, ele atua como um **controlador de fluxo lógico** que interliga várias etapas (steps) de um processo automatizado.
+
+---
+
+## Anotações e Insights
+
+Durante o desenvolvimento e estudo, alguns aprendizados importantes foram:
+
+- 🔸 **Desacoplamento de processos:** cada função Lambda executa uma responsabilidade isolada, o que torna o sistema mais modular e fácil de manter.
+- 🔸 **Visão clara do fluxo:** a interface visual do Step Functions ajuda a entender e depurar o caminho de execução.
+- 🔸 **Resiliência:** o Step Functions trata automaticamente falhas, reexecutando steps quando necessário.
+- 🔸 **Integração simples:** ele se conecta facilmente a outros serviços AWS (como DynamoDB, SQS, SNS e API Gateway).
+- 🔸 **Escalabilidade e baixo custo:** por ser serverless, o custo é baseado apenas nas execuções, o que é ótimo para projetos em crescimento.
+
+---
+
+## Serviços Utilizados
+
+- **AWS Step Functions** – Orquestração do workflow  
+- **AWS Lambda** – Execução de funções sem servidor  
+- **Amazon S3** – Armazenamento de dados e arquivos  
+- **Amazon DynamoDB** – Banco de dados NoSQL para persistência  
+- **Amazon CloudWatch** – Monitoramento das execuções  
+
+---
+
+## Benefícios dos Workflows Automatizados
+
+- Melhoria na **eficiência operacional**;  
+- Redução de **erros manuais**;  
+- Aumento na **visibilidade dos processos**;  
+- Facilita a **escalabilidade e manutenção** do sistema;  
+- Proporciona **agilidade** no desenvolvimento de soluções complexas.
+
+---
+
+## Conclusão
+
+O uso do **AWS Step Functions** simplifica a criação de **arquiteturas serverless e escaláveis**, permitindo construir soluções mais organizadas e confiáveis.  
+Esse projeto reforçou o entendimento sobre **integração entre serviços AWS**, **automação de tarefas** e **design de sistemas distribuídos**.
+
